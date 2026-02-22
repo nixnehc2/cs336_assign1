@@ -1,0 +1,11 @@
+# 大文件 / 不应提交到 Git（超过 GitHub 100MB 限制）
+checkpoint.pt
+tmp_data.bin
+
+# Python
+__pycache__/
+*.py[cod]
+.Python
+.env
+.venv/
+venv/
